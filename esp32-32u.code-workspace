@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "esp32-32u",
+			"path": "../../Documents/PlatformIO/Projects/esp32-32u"
+		}
+	],
+	"settings": {}
+}
